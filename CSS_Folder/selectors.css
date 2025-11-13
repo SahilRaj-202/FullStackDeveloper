@@ -1,0 +1,282 @@
+/*---------------------------UNIVERSAL-SELECTOR------------------------------------
+
+1. To select everything in a document.
+
+*        <-----it is universal selector
+{
+property:value;
+}
+
+----------------------------ELEMENT SELECTOR-----------------------------------------
+
+1.Selects all elements of the same type.
+
+h1        <------it is element selector
+{
+property:value;
+}
+
+
+------------------------------ID SELECTOR------------------------------------------
+
+1.Selector an element based on the value of the element's id attribute.
+
+#myid    <-------it is id selector
+{
+property:value;
+}
+
+------------------------------CLASS SELECTOR------------------------------------------
+
+1.Selector an element based on their class attribute.
+
+.myclass   <-------it is class selector
+{
+property:value;
+}
+
+
+------------------------------DESCENDANT SELECTOR------------------------------------------
+
+1.Selects all paragraphs inside divs.
+
+div p   <-------it is descendant selector
+{
+property:value;
+}
+
+
+------------------------------ADJACENT SIBLING COMBINATOR----------------------------------------
+
+1. Heading3 that comes immediately after any paragraph.
+
+p+h3  <-------it is sibling combinatior
+{
+property:value;
+}
+
+------------------------------CHILD COMBINATOR------------------------------------------
+
+1. Selects all buttons which are direct children of spans.
+
+span > button  <-------it is child combinatior
+{
+property:value;
+}
+
+
+
+----------------------------ATTRIBUTE SELECTOR------------------------------------------
+
+1. Selects element based on the presence or value of a given attribute.
+
+input[attr="value"] <-------it is attribute selector
+{
+property:value;
+}
+
+-------------------PSEUDO CLASS---------------------------
+1. A keyword added to a selector that specifies a special state of the selected elements
+
+(a):hover
+
+button:hover   <-------it is pseudo class
+{
+ property:value;
+}
+
+(b):active
+
+button:active
+{
+    property:value;
+}
+
+(c):checked
+
+input[type="radio"]:checked +label
+{
+   property:value;
+}
+
+(d):nth-of-type
+
+.post:nth-of-type(2) {
+  property:value;
+}
+
+
+------------------------------PSEUDO ELEMENT------------------------------------
+1.A keyowrd added to a selector that lets you style a specific part of the selector element
+
+(a) ::first-letter
+
+h1::first-letter
+{
+    
+ property:value;
+}
+
+(b) ::first-line
+
+p::first-line
+{
+     property:value;
+}
+
+(c) ::selection
+
+p::selection
+{
+  property:value;
+}
+
+
+-------------------------------CSS: CASCADING STYLE SHEETS--------------------------------
+
+ques. what is cascade in css.
+ans. The css cascade algorithm job to select css declaration in order to determine 
+     the correct values for css properties 
+
+     h2
+     {
+     backgound-color:yellow;
+     }
+
+     
+     h2
+     {
+     backgound-color:blue;           <----final color is blue display
+     }
+
+
+---------------------------SELECTOR SPECIFICITY-------------------------------------
+
+ques. what is specificity?
+ans. Specificity is an algorithm that calulates the weight that is applied to a given css declaration
+
+id > class > element
+
+more selector > less selector
+
+
+------------------------------INLINE SPECIFICITY-----------------------------------------------------
+
+Inline styles are more specific than id
+
+*/
+
+
+
+/*it is universal selector*/
+* {
+    font-family: 'Courier New';
+}
+
+
+/*it is element selector*/
+h3 {
+    color: rgba(185, 11, 185, 0.785);
+}
+
+h1 {
+    color: #B92B27;
+}
+
+
+/*it is id selector*/
+#login {
+    background-color: white;
+
+}
+
+#signup {
+    background-color: #B92B27;
+    color: white;
+}
+
+
+/*it is class selector*/
+.upvote {
+    background-color: #41cf41cf;
+    color: white;
+}
+
+
+/*it is descendant selector*/
+p a {
+    color: rgb(0, 0, 0);
+    background-color: rgb(251, 255, 0);
+}
+
+nav ul li {
+    color: rgb(255, 0, 43);
+}
+
+
+/* it is adjacent sibling combinator*/
+p+h3 {
+    text-decoration: underline;
+}
+
+.upvote+button {
+    color: white;
+    background-color: rgb(255, 160, 45);
+}
+
+/* it is child combinator*/
+div>input {
+    background-color: rgb(10, 240, 121);
+}
+
+
+/* it is attribute selector*/
+
+input[type="text"] {
+    color: red;
+}
+
+input[type="password"] {
+    color: chocolate;
+}
+
+input[type] {
+    background-color: ghostwhite;
+}
+
+/*it is pseudo class*/
+
+button:hover {
+    background-color: black;
+    color: white;
+}
+
+button:active {
+    background-color: pink;
+}
+
+input[type="radio"]:checked+label {
+    color: red;
+    font-weight: bold;
+}
+
+.post:nth-of-type(2) {
+    background-color: rgb(230, 146, 20);
+}
+
+
+/*it is pseudo element*/
+h1::first-letter
+{
+    color: rgb(255, 38, 0);
+}
+
+p::first-line
+{
+    color: purple;
+}
+
+p::selection
+{
+    color: rgb(244, 72, 5);
+}

@@ -1,0 +1,43 @@
+/*------------------------------FLEXBOX---------------------------------------
+1. It is a one-dimensional layout method for arranging items in rows or columns.
+2. The Flex Model
+
+             Direction = Row
+
+                  |
+                  |
+                  |
+    --------------|-----------------   Main Axis
+                  |
+                  |
+                  |
+            Cross Axis
+
+
+
+              Direction = Colunm
+             
+                  |
+                  |
+                  |
+    --------------|-----------------   Cross Axis
+                  |
+                  |
+                  |
+              Main Axis
+*/
+#outer
+{
+    height: 200px;
+    width: 800px;
+    background-color: aqua;
+}
+div{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(117, 232, 117);
+    display: flex;
+
+    margin: 10px;
+    border: 2px solid black;
+}

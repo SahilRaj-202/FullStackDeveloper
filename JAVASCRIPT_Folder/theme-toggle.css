@@ -1,0 +1,68 @@
+:root {
+  /* Light mode colors */
+  --bg-light: #ffffff;
+  --text-light: #1a1a1a;
+
+  /* Dark mode colors */
+  --bg-dark: #1a1a1a;
+  --text-dark: #ffffff;
+
+  /* Button colors */
+  --btn-light-bg: #1a1a1a;
+  --btn-light-text: #ffffff;
+  --btn-dark-bg: #ffffff;
+  --btn-dark-text: #1a1a1a;
+}
+
+body.light {
+  background: var(--bg-light);
+  color: var(--text-light);
+}
+
+body.dark {
+  background: var(--bg-dark);
+  color: var(--text-dark);
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Light Mode Button */
+body.light button {
+  background-color: var(--btn-light-bg);
+  color: var(--btn-light-text);
+}
+
+/* Dark Mode Button */
+body.dark button {
+  background-color: var(--btn-dark-bg);
+  color: var(--btn-dark-text);
+}
+
+/* Hover Effect */
+button:hover {
+  opacity: 0.8;
+}

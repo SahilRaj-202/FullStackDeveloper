@@ -1,0 +1,50 @@
+/*------------------------------------CSS ANIMATIONS---------------------------------------------
+1. To animate CSS Elements
+
+@keyframe myname
+{
+from{font sie:20px;}
+to{font size:40px}
+}
+
+-----------------------------------CSS ANIMATIONS PROPERTY----------------------------------------
+* animation-name
+* animation-duration
+* animation-timing-function
+* animation-delay
+* animation-iteration-count
+* animation-direction
+
+
+-----------------------------------% IN ANIMATIONS--------------------------------------------------
+1. @keyframe myname
+  {
+  0%{font-size:20px}
+  50%{font-size:30px}
+  100%{font-size:40px}
+  }
+*/
+
+
+.box {
+    height: 100px;
+    width: 300px;
+    background: linear-gradient(skyblue, rgb(255, 153, 0));
+    animation-name: fontanimation;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-delay: 0;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+
+}
+
+@keyframes fontanimation {
+    from {
+        font-size: 20px;
+    }
+
+    to {
+        font-size: 40px;
+    }
+}

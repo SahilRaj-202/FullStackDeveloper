@@ -1,0 +1,32 @@
+/*------------------------------CSS TRANSITION--------------------------------------
+1. Transition enable you to define the transition between two states of an element
+2. Transition shorthand
+  
+property name | duration | timing function |delay
+
+transition:margin-top 2s ease-in-out 0.2s
+
+---------------------------TRANSITION TIMING FUNCTION-----------------------------------------
+
+* transition-timing-function:linea;
+* transition-timing-function:ease-in;
+* transition-timing-function:steps;
+* transition-timing-function:cubic;
+
+*/
+
+div {
+  height: 100px;
+  width: 100px;
+  margin: 0 auto;
+  background-color: greenyellow;
+  margin-top: 10px;
+  transition: margin-top 2s ease-in .2s;
+
+}
+
+div:hover {
+  margin-top: 400px;
+  background-color: pink;
+
+}

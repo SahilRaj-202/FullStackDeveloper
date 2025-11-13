@@ -1,0 +1,138 @@
+/*------------------------------------CSS GRID--------------------------------------------
+1. Setting a container's display to grid will make all children grid item
+
+  container
+  {
+    display:grid;
+   }
+    
+------------------------------------GRID MODEL----------------------------------------
+ 
+* Grid Lines
+* Grid Cell
+* Grid Track
+
+        column lines
+    l1   l2   l3     l4
+l1 - -| - -| - - | - - | - - 
+      |    |     |     |
+l2 - -| - -| - - | - - | - - 
+      |    |     |     |         row lines  
+l3 - -| - -| - - | - - | - - 
+      |    |     |     |
+l4 - -| - -| - - | - - | - - 
+      |    |     |     |
+
+
+---------------------------------GRID TEMPLATE----------------------------------------------
+1. They define the lines & track sizing
+
+* grid-template-row;
+* grid-template-columns;
+
+
+----------------------------------GRID TEMPLATE-----------------------------------------------
+1. Repeat is used to divide all available space.
+
+* grid-template-row;:repeat(count,1fr);
+* grid-template-columns:repeat(count,1fr);
+
+* grid-template-row:repeat(2,1fr);
+* grid-template-row:1fr 1fr
+
+----------------------------------GRID GAPS--------------------------------------------------
+1. They define the gaps between the lines
+
+* row-gap
+* column-gap
+* grip-gap:rowGap columnGap;
+
+
+---------------------------------------GRID COLUMN-----------------------------------------------
+1. Defines an item's starting & ending position inside the column
+
+* grid-column-start:line_number;
+* grid-column-end:line_number;
+
+* grid-column:start_col/end_col;
+* grid-column:start_col/span number;
+
+
+---------------------------------------GRID ROW-----------------------------------------------
+1. Defines an item's starting & ending position inside the row
+
+* grid-row-start:line_number;
+* grid-row-end:line_number;
+
+* grid-row:start_col/end_col;
+* grid-row:start_col/span number;
+
+
+-------------------------------------COMMON PROPERTIES---------------------------------------
+1. Horizontal
+
+* justify-item  (container)
+* justify-self  (item)
+
+2. Vertical
+
+* align-items  (container)
+* align-self  (item)
+
+3. both value same
+
+* place-items
+* place-self
+
+
+*/
+/*-------------------------------------------------------------------------------------------------------------------------------*/
+
+.container {
+      height: 300px;
+      width: 600px;
+      background: linear-gradient(rgb(35, 255, 237), rgb(23, 47, 147), rgb(245, 4, 140));
+      display: grid;
+
+      grid-template-rows: 50px 50px 50px 50px 50px;
+      row-gap: 10px;
+      grid-template-columns: 100px 100px 100px;
+      column-gap: 10px;
+      /*
+    grip-gap:10px 10px;
+    
+    */
+
+      /*
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    */
+
+      /*
+
+    * This method is not good
+    grid-template-rows: auto auto;
+    grid-template-columns: auto auto auto;
+    
+    */
+
+
+}
+
+.item {
+      height: 50px;
+      width: 100px;
+      background-color: rgb(0, 255, 68);
+      border: 2px solid black;
+      text-align: center;
+}
+
+.one {
+      grid-column-start: 1;
+      grid-column-end: 3;
+}
+
+.two {
+      grid-row-start: 1;
+      grid-row-end: 3;
+}

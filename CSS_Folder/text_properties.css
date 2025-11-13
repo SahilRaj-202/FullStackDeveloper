@@ -1,0 +1,79 @@
+/*-------------------TEXT PROPERTIES--------------------------
+
+1. text align:
+
+text-align:left/start;
+text-align:right/endt;
+text-align:center;    
+text-align:justify;   
+------------------------------------------------------------------------------------
+2. font-weight:
+
+font-weight:normal;
+font-weight:bold;
+font-weight:100;
+font-weight:border;
+font-weight:lighter;
+------------------------------------------------------------------------------------
+3. text-decoration: sets the appearance of decorative lines on text like underline.
+
+text-decoration:underline;
+text-decoration:overline;
+text-decoration:line-through;
+-------------------------------------------------------------------------------------
+4. line-height: controls the height of the line of the text
+
+line-height:normal;
+line-height:2.5;
+-------------------------------------------------------------------------------------
+5. letter-spacing:controls the horizontal spacing behavior between text characters.
+
+letter-spacing:normal;
+letter-spacing:10px;
+------------------------------------------------------------------------------------
+6. font-size 
+
+Absolute                           Relative
+px                                 %                   
+pt                                 em
+pc                                 rem
+cm                                 ch
+mm                                 vh
+in                                 vw+many more
+
+
+#px:-most commonly used absolute unit.
+96px=1inch
+not suitable for responsive websites
+-------------------------------------------------------------------------------------
+7.font-family:specifies a prioritized list of one or more font family names.
+
+font-family:arial;
+-------------------------------------------------------------------------------------
+*/
+
+h1 {
+    text-align: center;
+}
+
+h2 {
+    font-weight: 800;
+}
+
+h3 {
+    text-decoration: rgb(0, 0, 0) double underline;
+}
+
+h4 {
+    line-height: 100px;
+}
+
+h5 {
+    letter-spacing: 30px;
+}
+
+h6 {
+    font-size: 50px;
+}p{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}

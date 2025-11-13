@@ -1,0 +1,52 @@
+/*-------------COLOR PROPERTY-----------------------
+
+Used to set the color of foreground.
+1. color:purple;
+
+h1
+{
+    color: orange;
+}
+
+2. color:#fffff;
+
+
+h1
+{
+    color: #f45fff;
+}
+    -----------------------BACKGROUND COLOR PROPERTY---------------------------------
+   
+    Used to set the color of background.
+    1. background-color:purple;
+
+h1
+{
+     background-color: orange;
+}
+
+2. color:#fffff;
+
+h1
+{
+    background-color: #f45fff;
+}
+*/
+
+h1
+{
+    color: #f45fff;
+    background-color: black;
+}
+
+p
+{
+    color:rgb(14, 147, 255);
+    background-color: #453646;
+}
+
+button
+{
+    color: rgb(255, 0, 89);
+    background-color: #1da5e9;
+}

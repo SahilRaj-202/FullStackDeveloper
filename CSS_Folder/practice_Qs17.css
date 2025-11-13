@@ -1,0 +1,25 @@
+h1 {
+    text-align: center;
+    background: linear-gradient(rgb(42, 255, 42), rgb(231, 255, 17));
+    border: 5px solid black;
+}
+
+.loader {
+    height: 100px;
+    width: 100px;
+    place-self: center;
+    border-radius: 100px;
+    border: 16px solid #f3f3f3;
+    border-top: 16px solid goldenrod;
+    animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+          transform: rotate(360deg);   
+    }
+}

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COLLEGE FORM</title>
+    <link rel="stylesheet" href="form_page.css">
+</head>
+
+<body>
+    <form action="/action">
+        <div class="form-section">
+            <h2>Personal Details</h2>
+            <label for="fname">First Name : </label>
+            <input type="text" id="fname" name="fname">
+            <br>
+            <label for="lname">Last Name : </label>
+            <input type="text" id="lname" name="lname">
+            <br>
+            <label for="father_name">Father Name :</label>
+            <input type="text" id="father_name" name="father_name">
+            <br>
+            <label for="mother_name">Mother Name :</label>
+            <input type="text" id="mother_name" name="mother_name">
+            <br>
+            <label for="d.o.b"> D.O.B : </label>
+            <input type="date" id="d.o.b" name="d.o.b">
+            <br>
+            <label>Gender : </label>
+            <input type="radio" name="gender" id="male" value="male">
+            <label for="male">Male</label>
+            <input type="radio" name="gender" id="female " value="female">
+            <label for="female">Female</label>
+            <br>
+            <label>Nationality : </label>
+            <input type="checkbox" value="nationality" id="india" name="nationality">
+            <label for="India">india</label>
+            <br>
+            <label for="Category"> Category :</label>
+            <select name="Category" id="Category">
+                <option value="'">Select..</option>
+                <option value="general">general</option>
+                <option value="obc">obc</option>
+                <option value="sc">sc</option>
+                <option value="st">st</option>
+                <option value="other">other</option>
+            </select>
+        </div>
+        <div class="form-section">
+            <h2>Contact Information </h2>
+            <label for="action">Address :</label>
+            <input type="text" id="Address" name="Address">
+            <br>
+            <label for="city">City :</label>
+            <input type="text">
+            <br>
+            <label for="state">State :</label>
+            <input type="text" name="state" id="state">
+            <br>
+            <label for="pincode">Pincode :</label>
+            <input type="text" name="pincode" id="pincode">
+            <br>
+            <label for="phone">Phone No :</label>
+            <input type="text" name="phone" id="phone">
+            <br>
+            <label for="email">Email ID :</label>
+            <input type="email" name="email" id="email">
+
+        </div>
+        <div class="form-section">
+                <h2>Educational Details</h2>
+                <label for="qualification">Qualification :</label>
+                <select name="qualification" id="qualification" >
+                    <option value="">Select..</option>
+                    <option value="10th">10th</option>
+                    <option value="12th">12th</option>
+                    <option value="graduation">Graduation</option>
+                    <option value="postgraduation">Postgraduation</option>
+                    <option value="other">Other</option>
+                </select>
+                <br>
+                <label for="year">Year of Passing :</label>
+                <input type="number" name="year" id="year">
+                <br>
+                <label for="board">Board/University :</label>
+                <input type="text" name="board" id="board">
+                <br>
+                <label for="percentage">Percentage/Grade :</label>
+                <input type="text" name="percentage" id="percentage" placeholder="e.g. 85% 0r A+"> 
+
+            </div>
+        </div>
+
+    </form>
+</body>
+
+</html>

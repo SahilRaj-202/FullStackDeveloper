@@ -1,0 +1,6 @@
+li{
+    display: inline;
+    margin: 3px;
+color: aliceblue;
+    background:linear-gradient(rgb(223, 234, 9),rgb(10, 178, 244),rgb(255, 94, 0));
+}

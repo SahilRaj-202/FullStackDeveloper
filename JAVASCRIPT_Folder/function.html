@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FUNCTION</title>
+</head>
+
+<body>
+  <h1>🔹 What is a Function in JavaScript? </h1>
+  <p>
+    A function in JavaScript is a block of code designed to perform a specific task.
+    You can define it once and reuse it many times.
+
+    It helps make code:
+
+    Reusable (write once, use many times)
+
+    Readable (organize code into logical blocks)
+
+    Maintainable (easy to fix/update) </p>
+  <br><br>
+  <hr>
+
+
+  <h1> 🔹 Function Syntax </h1>
+  <br>
+
+  <pre><h2>1. Function Declaration </h2>
+
+function greet() {
+  console.log("Hello, World!");
+}
+
+greet(); // calling the function
+
+<hr><br>
+<h2>2. Function with Parameters </h2>
+
+function greet(name) {
+  console.log("Hello, " + name + "!");
+}
+
+greet("Sahil");  // Hello, Sahil!
+
+greet("Raj");    // Hello, Raj!
+<hr><br>
+
+<h2>Function with Return Value</h2>
+ 
+function add(a, b) {
+  return a + b;
+}
+
+let result = add(5, 10);
+
+console.log(result); // 15
+<hr><br>
+<h2>Expression function</h2>
+let printSum=function()
+{
+  let sum=25+35;
+  console.log(sum);
+}
+printSum();
+<hr><br>
+
+<h2>Arrow function</h2>
+
+Greet=()=>
+{
+  console.log("good mornig")
+}
+Greet();
+<br><hr>
+
+<h2>(...) is aRest operate method</h2>
+
+function printValue(...val)
+{
+console.log(val)
+}
+printValue(1,2,3,4,5,6,7,8);
+</pre>
+
+
+  <script src="function.js"></script>
+</body>
+
+</html>

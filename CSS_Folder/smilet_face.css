@@ -1,0 +1,75 @@
+.face {
+    height: 400px;
+    width: 500px;
+    border-radius: 50%;
+    background-color: rgb(255, 145, 0);
+}
+
+.mouth {
+    width: 200px;
+    height: 75px;
+    background-color: brown;
+    border-radius: 0 0 60px 60px;
+    position: absolute;
+    top: 270px;
+    left: 160px;
+
+}
+
+.left_eye,
+.right_eye {
+    background-color: black;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: inline-block;
+    position: absolute;
+    left: 160px;
+    top: 100px;
+
+}
+
+.right_eye {
+    left: 320px;
+}
+
+.left_eyeball,
+.right_eyeball {
+    width: 20px;
+    height: 20px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 50%;
+    display: inline-block;
+    position: absolute;
+    top: 125px;
+    left: 195px;
+}
+
+.right_eyeball {
+    left: 345px;
+}
+
+.right_eyeball:hover,
+.left_eyeball:hover {
+    background-color: black;
+    transition: 2s;
+}
+
+.left_eye:hover,
+.right_eye:hover {
+    width: 80px;
+    height: 80px;
+    transition: 2s;
+}
+
+.mouth:hover {
+    width: 180px;
+    height: 55px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 0 0 60px 60px;
+    position: absolute;
+    top: 270px;
+    left: 160px;
+    transition-duration: 3s;
+
+}

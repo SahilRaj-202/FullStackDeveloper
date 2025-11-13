@@ -1,0 +1,45 @@
+/*------------------------------Z-INDEX---------------------------------
+1. It decides the stack level of element.
+2. Overlapping elements with a larger z-index cover those with a smaller one.
+
+* z-index:auto(0);
+*  z-index:1/2;
+*  z-index:-1/-2;
+*/
+
+
+
+.container
+{
+    height: 500px;
+    width: 500px;
+    background-color: aqua;
+    place-self: center;
+     border: 2px solid black;
+}
+h1{
+    text-align: center;
+}
+div{
+    height: 100px;
+    width: 100px;
+    margin: 10px;
+     border: 2px solid black;
+   
+}
+.one{
+background-color: rgb(243, 69, 0);  
+text-align: center;  
+}
+.two{
+background-color: rgb(190, 243, 0);  
+text-align: center;  
+position: relative;
+bottom: 50px;
+}
+.three{
+background-color: rgb(243, 0, 219);  
+text-align: center; 
+position: relative;
+bottom: 100px; 
+}

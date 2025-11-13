@@ -1,0 +1,55 @@
+/*------------------ NAME COLOR SYSTEM---------------------------
+
+Named Color                        color=black;
+
+each browser recognizes around 140 named color
+
+eg-red,black,blue,white etc.
+
+------------------RGB COLOR SYSTEM---------------------------
+
+RGB:--Red Green Blue (0-255)            color=rgb(0,0,0)
+
+red is rgb(255,0,0)
+black is rgb(0,0,0)
+blue is rgb(0,0,255)
+yellow is rgb(255,255,0)
+
+--------------------HEXADECIMAL COLOR SYSTEMS-------------------------------------
+
+Hexadecimal or Hex                    color=#fffff;
+
+letters:0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F;
+
+#ff    a5     11    
+ |     |      |
+RED   GREEN   BLUE
+
+#000000
+#0000ff
+#ffff00
+
+-----------------------------NUMBER SYSTEMS--------------------------------------
+
+Decimal(math)               Binary                        Hexadecimal
+
+Digits:0-9                  Digits:0 & 1                  Digits:0-9 and Letter A to E
+Used in daily math          Used in computer              Used in Hexacode or color system
+Base 10                     Base 2                        Base 16
+*/
+
+h1{
+    color: green;
+    background-color: rgb(41, 31, 31);
+}
+
+h2{
+    background-color: black;
+    color: rgb(105, 225, 125);
+}
+
+h3
+{
+color: #ffff00;
+background-color: #0000ff;
+}

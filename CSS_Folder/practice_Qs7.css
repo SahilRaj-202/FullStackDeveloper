@@ -1,0 +1,11 @@
+div.greetdiv .greet
+{
+    color: green;
+}
+.gretdiv p.greet
+{
+    color: blue;
+}
+.greetdiv .greetdiv{
+    color: red;
+}

@@ -1,0 +1,55 @@
+/*----------------------------------------MEDIA QUERIES-----------------------------------------
+1. help create a responsive website
+
+
+------------------------------------------------------------------------------------------
+* media features-width(of viewport)
+
+(a) @media(width:400px)
+  {
+    div{ backgound-color:red; }
+  }
+
+(b) @media(min-width:400px)
+   {
+     div{ backgound-color:red; }
+   }
+
+(c) @media(max-width:400px)
+    { 
+     div{ backgound-color:red; }
+    }
+
+(d) @media(min-width:400px) and @media(max-width:800px)
+    {
+      div { backgound-color:red;}
+    }
+------------------------------------------------------------------------------------------------
+* orientation(of viewport)
+
+(a) @media()
+   {
+     div{ background-color:red;}
+   }
+
+*/
+
+/*------------------------------------------------------------------------------------------------*/
+@media(width:400px) {
+   h1 {
+      transform: rotate(360deg);
+      transition-duration: 2s;
+      background-color: orange;
+
+
+   }
+}
+
+@media(orientation: landscape) {
+   h1 {
+      background-color: black;
+      color: white;
+      font-family: 'Courier New;
+
+   }
+}

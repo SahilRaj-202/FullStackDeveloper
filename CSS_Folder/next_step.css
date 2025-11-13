@@ -1,0 +1,29 @@
+/*----------------------------ALPHA CHANNEL---------------------------------
+1. Sets the opacity color
+2. Ranges from 0 and 1
+   0 means hidden
+
+rgba(255,255,255,0.3)
+     |    |   |    |
+    red green blue alph
+
+--------------------------------OPACITY-------------------------------------
+1. Sets the opacity for the element.
+2. Ranges from 0 to 1.
+ 0 means hidden
+ if opacity is 0 the whole things can hide 
+
+opacity:0.5
+*/
+
+
+div {
+    height: 200px;
+    width: 200px;
+    background-color: #9cf52071;
+}
+#opacity
+{
+    background-color: #f5d52071;
+    opacity: 0.9;
+}

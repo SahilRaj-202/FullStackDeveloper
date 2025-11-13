@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STRING METHOD</title>
+</head>
+<body>
+     <h2>JavaScript String Methods Examples</h2>
+  <ol>
+    <li>
+      <b>length</b> Returns string length  
+      <pre>
+let str = "Hello World";
+console.log(str.length); // 11
+      </pre>
+    </li>
+
+    <li>
+      <b>toUpperCase()</b> Converts to uppercase  
+      <pre>
+let str = "hello";
+console.log(str.toUpperCase()); // HELLO
+      </pre>
+    </li>
+
+    <li>
+      <b>toLowerCase()</b> Converts to lowercase  
+      <pre>
+let str = "HELLO";
+console.log(str.toLowerCase()); // hello
+      </pre>
+    </li>
+
+    <li>
+      <b>charAt(index)</b> Returns character at position  
+      <pre>
+let str = "JavaScript";
+console.log(str.charAt(4)); // S
+      </pre>
+    </li>
+
+    <li>
+      <b>charCodeAt(index)</b> Unicode value of character  
+      <pre>
+let str = "A";
+console.log(str.charCodeAt(0)); // 65
+      </pre>
+    </li>
+
+    <li>
+      <b>slice(start, end)</b> Extracts part of string  
+      <pre>
+let str = "Hello World";
+console.log(str.slice(0, 5)); // Hello
+      </pre>
+    </li>
+
+    <li>
+      <b>substring(start, end)</b> Similar to slice but no negative index  
+      <pre>
+let str = "Hello World";
+console.log(str.substring(0, 5)); // Hello
+      </pre>
+    </li>
+
+    <li>
+      <b>substr(start, length)</b> Extracts string by length  
+      <pre>
+let str = "Hello World";
+console.log(str.substr(0, 5)); // Hello
+      </pre>
+    </li>
+
+    <li>
+      <b>replace(search, replace)</b> Replace first match  
+      <pre>
+let str = "I love JavaScript";
+console.log(str.replace("JavaScript", "Python"));
+// I love Python
+      </pre>
+    </li>
+
+    <li>
+      <b>replaceAll(search, replace)</b> Replace all matches  
+      <pre>
+let str = "JS is cool, JS is powerful";
+console.log(str.replaceAll("JS", "JavaScript"));
+// JavaScript is cool, JavaScript is powerful
+      </pre>
+    </li>
+
+    <li>
+      <b>concat()</b> Joins strings  
+      <pre>
+let str1 = "Hello";
+let str2 = " World";
+console.log(str1.concat(str2)); // Hello World
+      </pre>
+    </li>
+
+    <li>
+      <b>trim()</b> Removes spaces from both sides  
+      <pre>
+let str = "   Hello   ";
+console.log(str.trim()); // Hello
+      </pre>
+    </li>
+
+    <li>
+      <b>trimStart()</b> / <b>trimEnd()</b> Removes spaces from start or end  
+      <pre>
+let str = "   Hello   ";
+console.log(str.trimStart()); // "Hello   "
+console.log(str.trimEnd());   // "   Hello"
+      </pre>
+    </li>
+
+    <li>
+      <b>split()</b> Splits string into array  
+      <pre>
+let str = "a,b,c";
+console.log(str.split(",")); // ["a","b","c"]
+      </pre>
+    </li>
+
+    <li>
+      <b>includes()</b> Checks if string contains value  
+      <pre>
+let str = "Hello World";
+console.log(str.includes("World")); // true
+      </pre>
+    </li>
+
+    <li>
+      <b>startsWith()</b> / <b>endsWith()</b> Checks beginning or end  
+      <pre>
+let str = "JavaScript";
+console.log(str.startsWith("Java")); // true
+console.log(str.endsWith("Script")); // true
+      </pre>
+    </li>
+
+    <li>
+      <b>indexOf()</b> First position of substring  
+      <pre>
+let str = "Hello World";
+console.log(str.indexOf("World")); // 6
+      </pre>
+    </li>
+
+    <li>
+      <b>lastIndexOf()</b> Last position of substring  
+      <pre>
+let str = "Hello Hello";
+console.log(str.lastIndexOf("Hello")); // 6
+      </pre>
+    </li>
+
+    <li>
+      <b>repeat(n)</b> Repeats string n times  
+      <pre>
+let str = "Hi ";
+console.log(str.repeat(3)); // Hi Hi Hi 
+      </pre>
+    </li>
+
+    <li>
+      <b>padStart()</b> / <b>padEnd()</b> Add padding  
+      <pre>
+let str = "5";
+console.log(str.padStart(3, "0")); // 005
+console.log(str.padEnd(3, "0"));   // 500
+      </pre>
+    </li>
+  </ol>
+
+    <script src="string_method.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+/*-------------------HOW TO INCLUDE STYLES----------------------- 
+
+External Stylesheet:--Writing CSS in a separate document &linking it wih HTML file.
+
+<head>
+   <link rel="stylesheet" href="CSS_file name">
+</head>
+
+*/
+
+h1{
+    color: red;
+    background-color: aqua;
+}

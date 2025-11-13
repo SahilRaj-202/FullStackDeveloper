@@ -1,0 +1,59 @@
+<!----SELECT ELEMENT----
+   ***Dropdown***
+   syntax of select
+   <select name="profession" id="profession">
+    <option value="student">Student</option>
+    <option value="dev">Web developer</option>
+   </select>
+   
+   --------------------------------------------------------------
+   ***RANGE INPUT**
+   syntax of range
+   <label for="volume">Volume</label>
+   <input type="range" min="0" max="100" name="vol" >
+   
+   ---------------------------------------------------------------
+   ***TEXT AREA***
+   syntax of text area
+
+   <label for="feedback">please provide your valuable feedback:</label>
+   <textarea name="feedback" id="feedback"></textarea>
+-->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SELECT ELEMENT</title>
+</head>
+
+<body>
+    <form action="/action">
+        <div>choose your profession
+            <select name="profession" id="profession">
+                <option>select the option</option>
+                <option value="student">Student</option>
+                <option value="dev">Web developer</option>
+                <option value="gamer">Gamer</option>
+                <option value="teacher">Teacher</option>
+            </select>
+        </div>
+
+        <label for="volume">Volume</label>
+        <input type="range" min="0" max="100" name="vol" id="volume" step="10">
+        <br>
+
+
+        <label for="feedback">please provide your valuable feedback:</label>
+        <textarea name="feedback" id="feedback"></textarea>
+
+        <button>Sumit</button>
+
+    </form>
+</body>
+
+</html>

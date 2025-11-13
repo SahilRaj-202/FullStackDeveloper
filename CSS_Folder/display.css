@@ -1,0 +1,37 @@
+/*-----------------DISPLAY----------------------------
+1. It sets whether an element is treated as block or inline element and  the layout used for its children.
+
+* display:inline;
+
+div
+{
+display:inline;
+}
+
+* display:block;
+
+div
+{
+display:inline;
+}
+
+*/
+
+/*
+h2
+{
+    display: inline;
+    background-color: pink;
+}
+span
+{
+    display: block;
+    background-color: rgb(86, 231, 86);
+}*/
+span{
+border: solid black 3px;
+height: 100px;
+width: 200px;
+padding: 50px;
+margin: 20px;
+}

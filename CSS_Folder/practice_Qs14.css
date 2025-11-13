@@ -1,0 +1,55 @@
+#box1
+{
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    transition: width 2s ease-in 0.5s;
+}
+#box1:hover
+{
+width: 600px;
+}
+#box2
+{
+    width: 100px;
+    height: 100px;
+    background-color:red;
+}
+#box2:hover
+{
+    transition-duration: 1s;
+      transform: translate(200px,200px) rotate(90deg);
+}
+
+#box3
+{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(8, 159, 254);
+  
+}
+#box3:hover
+{
+      transform: skewx(20deg);
+}
+#box4
+{
+    width: 100px;
+    height: 100px;
+    background-color: rgba(237, 215, 16, 0.458);
+}
+#box4:hover
+{
+box-shadow:  2px 2px 5px rgb(13, 13, 13);
+}
+
+#myPic
+{
+    width: 200px;
+    height: 200px;
+    color: aliceblue;
+    background: rgb(14, 248, 252);
+    background-image: url("woman.jpg");
+    opacity: 100%;
+    background-size: cover;
+}

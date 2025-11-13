@@ -1,0 +1,48 @@
+
+section {
+    margin-top: 100px;
+
+}
+
+div {
+    width: 200px;
+    height: 50px;
+    text-align: center;
+    background-color: rgba(0, 179, 255, 0.738);
+    border: solid black 2px;
+    margin: 10px;
+}
+
+div:nth-of-type(2n) {
+    background-color: rgba(255, 255, 0, 0.63);
+}
+
+div:nth-of-type(3n) {
+    background-color: rgba(255, 166, 0, 0.712);
+}
+
+/*------------------------ b) Scale Element-----------------------------*/
+#one:hover {
+    transform: scale(1.2);
+    transition: 2s;
+}
+
+#two:hover {
+    transition: 2s;
+    transform: scale(1.9);
+}
+
+#three:hover {
+    transition: 2s;
+    transform: scale(2.0);
+}
+
+#four:hover {
+    transition: 2s;
+    transform: scale(2.1);
+}
+
+#five:hover {
+    transition: 2s;
+    transform: scale(2.2,3);
+}

@@ -1,0 +1,167 @@
+/*-----------------------BOX MODEL IN CSS-----------------------
+        
+                     +---------------------------+
+                     |         Margin            |
+                     |  +---------------------+  |
+                     |  |      Border         |  |
+                     |  |  +---------------+  |  |
+                     |  |  |   Padding     |  |  |
+                     |  |  | +----------+  |  |  |
+                     |  |  | | Content  |  |  |  |
+                     |  |  | +----------+  |  |  |
+                     |  |  +---------------+  |  |
+                     |  +---------------------+  |
+                     +---------------------------+
+                     
+                     
+-------------------------------------------------------------------------
+(a) Height
+1. By default it sets the content area height of the element.
+    div
+    {
+    height:100px;
+    }
+-------------------------------------------------------------------------
+(b) Width
+1. By default it sets the content area width of the element
+   div
+   {
+   width:100px;
+   }
+--------------------------------------------------------------------------
+(c) Border
+1. Used to set an element border.
+ * border-width
+
+ div
+   {
+   border-width:5px;
+   }
+
+ * border-style
+ 
+ div
+   {
+   border-style:solid;
+   }
+ 
+   * border-color
+ div
+   {
+   border-color:pink;
+   }
+----------------------------------------------------------------------------
+ 2. border shorthand
+    width | style | color
+
+    div
+    {
+    border:2px solid blue; 
+    }
+------------------------------------------------------------------------------
+ 3. border side:-To control an individual side of the box.
+ * border-left
+ * border-right
+ * border-top
+ * border-buttom
+------------------------------------------------------------------------------
+ 4. border radius:-Used to round the corners of an element's outer border edge.
+
+ div
+ {
+border-radius:15px;
+ }
+ ------------------------------------------------------------------------------
+(d) Padding
+
+* padding-left
+ div
+ {
+ padding left:50px
+ }
+
+* padding-right
+div
+ {
+ padding-right:50px
+ } 
+
+* padding-top
+div
+ {
+ padding-top:50px
+ }
+
+* padding-bottom
+div
+ {
+ padding-bottom:50px
+ } 
+-------------------------------------------------------------------------
+(e) Margin
+1. To set spacing on the outside of border
+* margin-left
+div
+ {
+ margin-left:50px
+ } 
+
+* margin-right
+div
+ {
+ margin-right:50px
+ } 
+
+* margin-top
+div
+ {
+ margin-top:50px
+ } 
+
+* margin-bottom
+div
+ {
+ margin-bottom:50px
+ } 
+
+
+*/
+
+
+
+div {
+  height: 200px;
+  width: 500px;
+  background-color: pink;
+  border-width: 5px;
+  border-style: solid;
+  border-color: rgb(227, 0, 0);
+  border-radius: 10px;
+  padding-top: 10px;
+  margin-bottom: 10px;
+  margin-left: 50px;
+  text-align: center;
+}
+
+h1 {
+  text-align: center;
+  border-width: 2px;
+  border-style: dotted;
+  border-color: rgb(9, 255, 13);
+  border-radius: 5px;
+
+}
+
+button {
+  border-color: black;
+  border-radius: 10px;
+  border-width: 10px;
+ 
+}
+
+button:hover {
+  background-color: chocolate;
+  color: aqua;
+  border-color: rgb(5, 251, 238);
+
+}

@@ -1,0 +1,18 @@
+li:link
+{
+    color: rgb(246, 141, 141);
+    text-decoration: none; 
+}
+li:visited
+{
+ color: rgb(221, 0, 0);   
+}
+
+li:hover
+{
+    color: rgb(255, 0, 0);
+    text-decoration: underline;
+}
+li:active{
+    color: rgb(22, 228, 228);
+}

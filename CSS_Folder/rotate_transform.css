@@ -1,0 +1,56 @@
+/*----------------------------TRANSFORMS PROPERTY-------------------------------
+1.This property lets you
+  a) Rotate Element ---transform:rotate(45deg);
+  b) Scale Element  ---transform:scale(0.5);
+  c) Skew Element   ---transform:skew(30deg)
+  d) Translate Element
+  */
+
+
+
+section {
+    margin-top: 100px;
+}
+
+div {
+    width: 200px;
+    height: 50px;
+    text-align: center;
+    background-color: rgba(0, 179, 255, 0.738);
+    border: solid black 2px;
+    margin: 10px;
+}
+
+div:nth-of-type(2n) {
+    background-color: rgba(255, 255, 0, 0.63);
+}
+
+div:nth-of-type(3n) {
+    background-color: rgba(255, 166, 0, 0.712);
+}
+
+/*------------------------ a) Rotate Element-----------------------------*/
+#one:hover {
+    transform: rotate(30deg);
+    transition: 2s;
+}
+
+#two:hover {
+    transition: 2s;
+    transform: rotate(60deg);
+}
+
+#three:hover {
+    transition: 2s;
+    transform: rotate(90deg);
+}
+
+#four:hover {
+    transition: 2s;
+    transform: rotate(120deg);
+}
+
+#five:hover {
+    transition: 2s;
+    transform: rotate(150deg);
+}

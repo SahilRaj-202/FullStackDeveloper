@@ -1,0 +1,23 @@
+/***************************TOPIC OF CSS**********************************
+
+1. it is a language that is used to describle the style of a document.
+
+2. css means cascading style sheets 
+
+-------------------------------------BASIC FORMAT OF CSS-------------------------------------
+selector 
+h1
+    {
+  property  value  
+     color:red;
+    }
+
+    -----------------------------------HOW TO INCLUDE STYLES?---------------------------------------------
+
+    1.Inline:--Writing styles directly inline on each element.
+
+    syntax 
+    <h1 style="color:red"> Apna College</h1>
+    */
+
+

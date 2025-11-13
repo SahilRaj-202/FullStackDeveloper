@@ -1,0 +1,379 @@
+.container {
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(orange, red);
+    display: grid;
+    grid-template-rows: repeat(7, 1fr);
+    grid-template-columns: repeat(8, 1fr);
+    row-gap: 5px;
+    column-gap: 5px;
+    align-items: center;
+
+}
+
+.A {
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    background-image: url("https://th.bing.com/th?q=Apple+Imgae+URL&w=120&h=120&c=1&rs=1&qlt=70&o=7&cb=1&dpr=1.3&pid=InlineBlock&rm=3&mkt=en-IN&cc=IN&setlang=en&adlt=moderate&t=1&mw=247");
+    background-size: cover;
+    margin: 20px 0 0 20px;
+}
+
+.B {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-color: aqua;
+    background-image: url("https://th.bing.com/th/id/OIP.uyB_Ju2bQBz8jLsgLbkzswHaHa?w=175&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3");
+    background-size: cover;
+    margin: 20px 0 0 20px;
+}
+
+.C {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-image: url("https://th.bing.com/th/id/OIP.rhYTi8T0ttqsWDDI59qitwHaE8?w=219&h=183&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3");
+    background-color: aqua;
+    background-size: cover;
+    margin: 20px 0 0 20px;
+}
+
+
+.D {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-image: url("");
+    background-size: cover;
+    background-color: aqua;
+    margin: 20px 0 0 20px;
+}
+
+.E {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-color: aqua;
+    background-size: cover;
+    margin: 20px 0 0 20px;
+}
+
+
+.F {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-image: url("");
+    background-size: cover;
+    margin: 20px 0 0 20px;
+    background-color: aqua;
+}
+
+.G {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-size: cover;
+    margin: 20px 0 0 20px;
+    background-color: aqua;
+}
+
+.H {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-size: cover;
+    margin: 20px 0 0 20px;
+    background-color: aqua;
+}
+
+.I {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-size: cover;
+    margin: 20px 0 0 20px;
+    background-color: aqua;
+}
+
+.J {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-size: cover;
+    margin: 20px 0 0 20px;
+    background-color: aqua;
+}
+
+.K {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-color: aqua;
+    background-size: cover;
+    margin: 20px 0 0 20px;
+    background-size: cover;
+}
+
+.L {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-color: aqua;
+    margin: 20px 0 0 20px;
+}
+
+
+.M {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-color: aqua;
+    background-size: cover;
+    margin: 20px 0 0 20px;
+}
+
+.N {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-color: aqua;
+    background-size: cover;
+    margin: 20px 0 0 20px;
+}
+
+.O {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    margin: 20px 0 0 20px;
+    background-color: aqua;
+    background-size: cover;
+}
+
+.P {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-color: aqua;
+    margin: 20px 0 0 20px;
+    background-size: cover;
+}
+
+.Q {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-color: aqua;
+    background-size: cover;
+    margin: 20px 0 0 20px;
+}
+
+.R {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-color: aqua;
+    margin: 20px 0 0 20px;
+    background-size: cover;
+}
+
+.S {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-color: aqua;
+    margin: 20px 0 0 20px;
+    background-size: cover;
+}
+
+
+
+.T {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-color: aqua;
+    background-size: cover;
+    margin: 20px 0 0 20px;
+}
+
+.U {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-color: aqua;
+    background-size: cover;
+    margin: 20px 0 0 20px;
+}
+
+
+.V {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-color: aqua;
+    background-size: cover;
+    margin: 20px 0 0 20px;
+}
+
+.W {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-color: aqua;
+    background-size: cover;
+    margin: 20px 0 0 20px;
+}
+
+.X {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-color: aqua;
+    margin: 20px 0 0 20px;
+    background-size: cover;
+}
+
+.Y {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-color: aqua;
+    background-size: cover;
+    margin: 20px 0 0 20px;
+}
+
+.Z {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-color: aqua;
+    margin: 20px 0 0 20px;
+    background-size: cover;
+}
+
+
+.A:hover {
+    transform: scale3d(1.3, 1.3, 1.3);
+    transition-duration: 1s;
+}
+
+.B:hover {
+    transform: scale3d(1.3, 1.3, 1.3);
+    transition-duration: 1s;
+}
+
+.C:hover {
+    transform: scale3d(1.3, 1.3, 1.3);
+    transition-duration: 1s;
+}
+
+.D:hover {
+    transform: scale3d(1.3, 1.3, 1.3);
+    transition-duration: 1s;
+}
+
+.E:hover {
+    transform: scale3d(1.3, 1.3, 1.3);
+    transition-duration: 1s;
+}
+
+.F:hover {
+    transform: scale3d(1.3, 1.3, 1.3);
+    transition-duration: 1s;
+}
+
+.G:hover {
+    transform: scale3d(1.3, 1.3, 1.3);
+    transition-duration: 1s;
+}
+
+.H:hover {
+    transform: scale3d(1.3, 1.3, 1.3);
+    transition-duration: 1s;
+}
+
+.I:hover {
+    transform: scale3d(1.3, 1.3, 1.3);
+    transition-duration: 1s;
+}
+
+.J:hover {
+    transform: scale3d(1.3, 1.3, 1.3);
+    transition-duration: 1s;
+}
+
+.K:hover {
+    transform: scale3d(1.3, 1.3, 1.3);
+    transition-duration: 1s;
+}
+
+.L:hover {
+    transform: scale3d(1.3, 1.3, 1.3);
+    transition-duration: 1s;
+}
+
+.M:hover {
+    transform: scale3d(1.3, 1.3, 1.3);
+    transition-duration: 1s;
+}
+
+.N:hover {
+    transform: scale3d(1.3, 1.3, 1.3);
+    transition-duration: 1s;
+}
+
+.O:hover {
+    transform: scale3d(1.3, 1.3, 1.3);
+    transition-duration: 1s;
+}
+
+.P:hover {
+    transform: scale3d(1.3, 1.3, 1.3);
+    transition-duration: 1s;
+}
+
+.Q:hover {
+    transform: scale3d(1.3, 1.3, 1.3);
+    transition-duration: 1s;
+}
+
+.R:hover {
+    transform: scale3d(1.3, 1.3, 1.3);
+    transition-duration: 1s;
+}
+
+.S:hover {
+    transform: scale3d(1.3, 1.3, 1.3);
+    transition-duration: 1s;
+}
+
+.U:hover {
+    transform: scale3d(1.3, 1.3, 1.3);
+    transition-duration: 1s;
+}
+
+.V:hover {
+    transform: scale3d(1.3, 1.3, 1.3);
+    transition-duration: 1s;
+}
+
+.W:hover {
+    transform: scale3d(1.3, 1.3, 1.3);
+    transition-duration: 1s;
+}
+
+.X:hover {
+    transform: scale3d(1.3, 1.3, 1.3);
+    transition-duration: 1s;
+}
+
+.Z:hover {
+    transform: scale3d(1.3, 1.3, 1.3);
+
+    transition-duration: 1s;
+}
